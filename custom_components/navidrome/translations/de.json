@@ -1,0 +1,56 @@
+{
+    "config": {
+        "step": {
+            "user": {
+                "title": "Navidrome einrichten",
+                "description": "Gib die Serveradresse ohne http/https ein. Verwende für einen lokalen Server das Format IP:Port (Standardport 4533). Bei einer Domain genügt der Domainname.",
+                "data": {
+                    "host": "Host oder URL",
+                    "username": "Benutzername",
+                    "password": "Passwort",
+                    "use_ssl": "SSL aktivieren (https:// wird verwendet)"
+                }
+            }
+        },
+        "error": {
+            "cannot_connect": "Verbindung zum Server fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unbekannter Fehler"
+        },
+        "abort": {
+            "already_configured": "Dieser Server ist bereits eingerichtet."
+        }
+    },
+    "entity": {
+        "button": {
+            "start_scan": {
+                "name": "Scan starten"
+            }
+        },
+        "sensor": {
+            "scan_status": {
+                "name": "Scanstatus",
+                "state": {
+                    "scanning": "Scan läuft",
+                    "idle": "Inaktiv",
+                    "unknown": "Unbekannt"
+                }
+            },
+            "last_scan": {
+                "name": "Letzter Scan"
+            },
+            "total_genres": {
+                "name": "Anzahl der Genres"
+            },
+            "total_artists": {
+                "name": "Anzahl der Interpreten"
+            },
+            "total_songs": {
+                "name": "Anzahl der Titel"
+            },
+            "total_playlists": {
+                "name": "Anzahl der Wiedergabelisten"
+            }
+        }
+    }
+}
